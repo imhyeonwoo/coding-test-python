@@ -19,3 +19,8 @@ print(result)
 result = list(product(data, repeat = 2))
 print("중복 순열")
 print(result)
+
+# 중복 조합
+result = list(combinations_with_replacement(data, 2))
+print("중복 조합")
+print(result)
