@@ -28,4 +28,14 @@ def solution(myString, pat):
 # 개선
 def solution(myString, pat):
     temp = ""
-    
+    for ch in myString:
+        if ch == "A":
+            temp += "B"
+        else:
+            temp += "A"
+    return 1 if pat in temp else 0
+'''
+- 문자열에서 부분문자열 존재 여부는 in으로 확인할 수 있다.
+- 인덱스가 필요 없으면 for ch in 문자열로 바로 순회할 수 있다.
+- 개수를 세는 문제가 아니라 존재 여부만 확인하는 문제라면 찾는 순간 바로 반환하거나 in을 쓰면 된다.
+'''
