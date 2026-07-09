@@ -1,0 +1,31 @@
+'''
+문제 설명
+문자 "A"와 "B"로 이루어진 문자열 myString과 pat가 주어집니다. 
+myString의 "A"를 "B"로, "B"를 "A"로 바꾼 문자열의 연속하는 부분 문자열 중 
+pat이 있으면 1을 아니면 0을 return 하는 solution 함수를 완성하세요.
+'''
+# 나의 풀이 (틀리진 않았지만...)
+def solution(myString, pat):
+    temp = ""
+    count = 0
+    for i in range(len(myString)):
+        if myString[i] == "A":
+            temp += "B"
+        else:
+            temp += "A"
+    
+    # 탐색 범위 길이 : len(pat)
+    # len(temp) - len(pat) + 1만큼 iteration
+    # temp[0:len(pat)], temp[1:len(pat)+1]
+    for i in range(len(temp) - len(pat) + 1):
+        if temp[i:len(pat)+i] == pat:
+            count += 1
+        else:
+            pass
+        
+    return 1 if count != 0 else 0
+
+# 개선
+def solution(myString, pat):
+    temp = ""
+    
