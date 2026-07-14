@@ -6,6 +6,7 @@
 numbers	direction	result
 [1, 2, 3]	"right"	[3, 1, 2]
 [4, 455, 6, 4, -1, 45, 6]	"left"	[455, 6, 4, -1, 45, 6, 4]
+https://school.programmers.co.kr/learn/courses/30/lessons/120844
 '''
 def solution(numbers, direction):
     if direction == "right":
