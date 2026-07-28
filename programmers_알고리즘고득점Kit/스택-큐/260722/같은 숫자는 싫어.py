@@ -1,3 +1,6 @@
+'''
+https://school.programmers.co.kr/learn/courses/30/lessons/12906
+'''
 # 스택 공부 전 나의 풀이
 def solution(arr):
     answer = []

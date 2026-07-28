@@ -1,5 +1,5 @@
 '''
-
+https://school.programmers.co.kr/learn/courses/30/lessons/42587
 '''
 # 막히기 전까지 나의 풀이
 from collections import deque
