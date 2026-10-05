@@ -15,6 +15,11 @@
     "editor.wordBasedSuggestions": "off",
     "editor.parameterHints.enabled": false,
 
+    "editor.renderWhitespace": "none",
+    "editor.renderValidationDecorations": "off",
+
+    "files.trimTrailingWhitespace": true,
+
     "python.analysis.typeCheckingMode": "off",
 
     "github.copilot.enable": {
