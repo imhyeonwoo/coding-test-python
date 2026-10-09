@@ -19,17 +19,11 @@
     "editor.renderValidationDecorations": "off",
 
     "problems.decorations.enabled": false,
-    "explorer.decorations.badges": false,
-    "explorer.decorations.colors": false,
-    "workbench.editor.decorations.badges": false,
-    "workbench.editor.decorations.colors": false,
 
     "files.trimTrailingWhitespace": true,
 
     "python.analysis.typeCheckingMode": "off",
-    "python.analysis.ignore": [
-        "**/*"
-    ],
+    "pylint.enabled": false,
 
     "github.copilot.enable": {
         "*": false
